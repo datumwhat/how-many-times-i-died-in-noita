@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "scripts": { "build": "tsc scene.ts --target es2020 --strict --removeComments" },
+  "devDependencies": { "typescript": "6.0.3" }
+}
